@@ -112,13 +112,12 @@ we need is Code for this company.
 
 **note**
 
-    This is a scheme quote with all possible details. Since it is a dictionary you can easily 
-    chop off fields of your interest.
+This is a scheme quote with all possible details. Since it is a dictionary you can easily chop off fields of your interest.
 
 **warning**
 
-    Always use AMFI codes of schemes.
-	All scheme codes are presented here -
+Always use AMFI codes of schemes.
+All scheme codes are presented here -
 	https://raw.githubusercontent.com/NayakwadiS/mftool/master/data/Scheme_codes.txt
 	or 
 	use mf.get_scheme_codes()
@@ -144,7 +143,7 @@ To get more scheme details
 **note** 
 
     only use new scheme codes to get info presented here-
-    https://github.com/NayakwadiS/Forecasting_Mutual_Funds/blob/master/codes.json
+    [https://github.com/NayakwadiS/Forecasting_Mutual_Funds/blob/master/codes.json](https://github.com/NayakwadiS/Forecasting_Mutual_Funds/blob/master/codes.json)
     
 
 List of Mutual Funds Scheme Codes & Names
@@ -224,8 +223,8 @@ Get Scheme Historical NAV's data
 
 **note**
 
-    To use mf.history(), we have to use new scheme codes presented here-
-    https://github.com/NayakwadiS/Forecasting_Mutual_Funds/blob/master/codes.json
+To use `mf.history()`, we have to use new scheme codes presented here-
+https://github.com/NayakwadiS/Forecasting_Mutual_Funds/blob/master/codes.json
     
 
 Calculate Market value of Units
@@ -248,79 +247,79 @@ Calculate Returns
 
 This calculates the Absolute return and IRR annulised return
 
->>> value = mf.calculate_returns(code=119062,balanced_units=1718.925, monthly_sip=2000, investment_in_months=51)
->>> print(value)
-{'scheme_code': '119062', 
- 'scheme_name': 'xxxxxxxxxxxxx',
- 'last_updated': '01-Feb-2022', 
- 'nav': '85.497', 
- 'final_investment_value': '157214.45', 
- 'absolute_return': '35.53 %', 
- 'IRR_annualised_return': '6.49 %'
- }
+    >>> value = mf.calculate_returns(code=119062,balanced_units=1718.925, monthly_sip=2000, investment_in_months=51)
+    >>> print(value)
+    {'scheme_code': '119062', 
+     'scheme_name': 'xxxxxxxxxxxxx',
+     'last_updated': '01-Feb-2022', 
+     'nav': '85.497', 
+     'final_investment_value': '157214.45', 
+     'absolute_return': '35.53 %', 
+     'IRR_annualised_return': '6.49 %'
+    }
  
 Get daily performance of Equity schemes
 -------------------------------------------------
 
 To get daily Performance of open ended equity schemes for all AMCs
 
->>> value = mf.get_open_ended_equity_scheme_performance(True)
->>> print(value)
-{
-	"Large Cap": [{
-		"scheme_name": "xxxxxxxxxxxxxxxx",
-		"benchmark": "NIFTY 50 Total Return",
-		"latest NAV- Regular": "xxxxx",
-		"latest NAV- Direct": "xxxxx",
-		"1-Year Return(%)- Regular": "8.72",
-		"1-Year Return(%)- Direct": "9.48",
-		"3-Year Return(%)- Regular": "10.22",
-		"3-Year Return(%)- Direct": "11.22",
-		"5-Year Return(%)- Regular": "7.33",
-		"5-Year Return(%)- Direct": "8.33"
-	},
-	.
-	.
-	.
-	.
-	],
-	"Large & Mid Cap": [
-	{
-		"scheme_name": "xxxxxxxxxxxxxxxxxx",
-		"benchmark": "NIFTY Large Midcap 250 Total Return Index",
-		"latest NAV- Regular": "xxxxx",
-		"latest NAV- Direct": "xxxxx",
-		"1-Year Return(%)- Regular": "13.45",
-		"1-Year Return(%)- Direct": "14.45",
-		"3-Year Return(%)- Regular": "9.15",
-		"3-Year Return(%)- Direct": "10.35",
-		"5-Year Return(%)- Regular": "8.32",
-		"5-Year Return(%)- Direct": "9.41"
-	},
-	.
-	.
-]}
+    >>> value = mf.get_open_ended_equity_scheme_performance(True)
+    >>> print(value)
+    {
+    	"Large Cap": [{
+    		"scheme_name": "xxxxxxxxxxxxxxxx",
+    		"benchmark": "NIFTY 50 Total Return",
+    		"latest NAV- Regular": "xxxxx",
+    		"latest NAV- Direct": "xxxxx",
+    		"1-Year Return(%)- Regular": "8.72",
+    		"1-Year Return(%)- Direct": "9.48",
+    		"3-Year Return(%)- Regular": "10.22",
+    		"3-Year Return(%)- Direct": "11.22",
+    		"5-Year Return(%)- Regular": "7.33",
+    		"5-Year Return(%)- Direct": "8.33"
+    	},
+    	.
+    	.
+    	.
+    	.
+    	],
+    	"Large & Mid Cap": [
+    	{
+    		"scheme_name": "xxxxxxxxxxxxxxxxxx",
+    		"benchmark": "NIFTY Large Midcap 250 Total Return Index",
+    		"latest NAV- Regular": "xxxxx",
+    		"latest NAV- Direct": "xxxxx",
+    		"1-Year Return(%)- Regular": "13.45",
+    		"1-Year Return(%)- Direct": "14.45",
+    		"3-Year Return(%)- Regular": "9.15",
+    		"3-Year Return(%)- Direct": "10.35",
+    		"5-Year Return(%)- Regular": "8.32",
+    		"5-Year Return(%)- Direct": "9.41"
+    	},
+    	.
+    	.
+    ]}
 
 
 Get daily performance of open ended Debt schemes
 -------------------------------------------------
 
->>> value = mf.get_open_ended_debt_scheme_performance(True)
->>> print(value)
+    >>> value = mf.get_open_ended_debt_scheme_performance(True)
+    >>> print(value)
 
 
 Get daily performance of Hybrid schemes
 -------------------------------------------------
 
->>> value = mf.get_open_ended_hybrid_scheme_performance(True)
->>> print(value)
+    >>> value = mf.get_open_ended_hybrid_scheme_performance(True)
+    >>> print(value)
 
 
 Get daily performance of Solution schemes
 -------------------------------------------------
 
->>> value = mf.get_open_ended_solution_scheme_performance(True)
->>> print(value)
+    >>> value = mf.get_open_ended_solution_scheme_performance(True)
+    >>> print(value)
 
 
 All AMC profiles
@@ -328,8 +327,8 @@ All AMC profiles
 
 Methode gives us Profile data of all AMCs
 
->>> amc_details = mf.get_all_amc_profiles(True)
->>> print(amc_details)
+    >>> amc_details = mf.get_all_amc_profiles(True)
+    >>> print(amc_details)
 
 
 Compare Funds
@@ -337,18 +336,13 @@ Compare Funds
 
 plot and Compare trend of mutual funds
 
->>> result = mf.compare_trend(['xxxxxx', 'xxxxxx'], '1-1-2015', '29-12-2018')
+    >>> result = mf.compare_trend(['xxxxxx', 'xxxxxx'], '1-1-2015', '29-12-2018')
 
 
 Related Projects
 ===================
 1. Forecasting Mutual Funds -
-	https://github.com/NayakwadiS/Forecasting_Mutual_Funds
+	[https://github.com/NayakwadiS/Forecasting_Mutual_Funds](https://github.com/NayakwadiS/Forecasting_Mutual_Funds)
 	
 2. Predict Cryptocurrency in Indian Rupee-
-	https://github.com/NayakwadiS/Predict_Cryptocurrency_INR
-
-
-.. disqus::
-
-
+	[https://github.com/NayakwadiS/Predict_Cryptocurrency_INR](https://github.com/NayakwadiS/Predict_Cryptocurrency_INR)
