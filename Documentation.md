@@ -174,15 +174,15 @@ Get Scheme Historical NAV's data
 
 1. Get data as Dataframe
 
-    >>> df = mf.get_scheme_historical_nav("119597",as_Dataframe=True)
+    `>>> df = mf.get_scheme_historical_nav("119597",as_Dataframe=True)`
 
 2. Get data as JSON
 
-    >>> data = mf.get_scheme_historical_nav("119597",as_json=True)
+    `>>> data = mf.get_scheme_historical_nav("119597",as_json=True)`
     
 3. Alternative, view historical data with one day change 
 
-    >>> df = mf.history('0P0000XVAA',start=None,end=None,period='3mo',as_dataframe=True)
+    `>>> df = mf.history('0P0000XVAA',start=None,end=None,period='3mo',as_dataframe=True)`
 
 
 **Note**
