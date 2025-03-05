@@ -84,7 +84,7 @@ Get Available Schems
 
 To get all available schemes under specific AMC
 returns a dictionary with key as scheme code and value as scheme name for given amc.
-
+::
 >>> result = mf.get_available_schemes('ICICI')
 >>> print(result)
 {'112343': 'ICICI Prudential Banking and PSU Debt Fund -  Daily IDCW',
@@ -99,7 +99,7 @@ Getting a Scheme Quote
 Before going though other fundamental APIs. We will first see how to get a quote.
 Assume that we want to fetch current nav of ANY scheme. The only thing 
 we need is Code for this company.  
-
+::
 >>> q = mf.get_scheme_quote('119597') # it's ok to use both string or integer as codes.
 >>> print(q)
 {"scheme_code": "119597",
@@ -124,7 +124,7 @@ we need is Code for this company.
 
 Get Scheme Details
 -------------------
-
+::
 >>> mf.get_scheme_details("117865")
 {'fund_house': 'xxxxxxxxxxxxx',
  'scheme_type': 'IL&FS Mutual Fund',
