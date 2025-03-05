@@ -72,26 +72,26 @@ Instantiation
 
 As mentioned earlier, mftool comes pre-built with all the right url mappings and hence 
 instantiating it requires no contructor arguments.
-
-`from mftool import Mftool`
-`mf = Mftool()`
-`print(mf)`
+`
+from mftool import Mftool 
+mf = Mftool()
+print(mf)`
 
 Driver Class for The Association of Mutual Funds in India (AMFI)
 
 
-Get Available Schems
+Get Available Schemes
 --------------------
 
 To get all available schemes under specific AMC
 returns a dictionary with key as scheme code and value as scheme name for given amc.
-::
+`
 >>> result = mf.get_available_schemes('ICICI')
 >>> print(result)
 {'112343': 'ICICI Prudential Banking and PSU Debt Fund -  Daily IDCW',
 .
 .
-}
+}`
 
 
 Getting a Scheme Quote
