@@ -1,7 +1,7 @@
 Introduction
 ============
 
-mftool is a library for getting publically available real time Mutual Funds data in India.
+mftool is a library for getting publicly available real time Mutual Funds data in India.
 It can be used in various types of projects which requires getting live quotes for a given scheme or build large data sets for further data analytics.
 The accuracy of data is only as correct as provided on amfiindia
 
@@ -48,8 +48,7 @@ exception.
 
 **warning**
 
-    You need to have a working internet connection while using this library. It will raise URLErorr 
-    in case there is no internet connectivity. Hence please handle this scenario in your code.
+You need to have a working internet connection while using this library. It will raise URLErorr in case there is no internet connectivity. Hence please handle this scenario in your code.
 
 	
 Library Walkthrough with Examples
@@ -148,7 +147,7 @@ List of Mutual Funds Scheme Codes & Names
 -----------------------------------------
 
 This is very trivial in general, if you are browsing manually. But there is a way to get it 
-programatically as well. 
+programmatically as well. 
 
     >>> all_scheme_codes = mf.get_scheme_codes() # you can use as_json=True to get all codes in json format
     >>> print(all_scheme_codes)
@@ -175,16 +174,16 @@ Get Scheme Historical NAV's data
 
 1. Get data as Dataframe
 
-    >>> df = mf.get_scheme_historical_nav("119597",as_Dataframe=True)
-    >>> print(df)
-                     nav
-    date                
-    26-10-2021  81.08400
-    25-10-2021  79.60400
-    20-10-2021  82.30800
-    19-10-2021  83.97800
-    18-10-2021  85.41100
-    ...              ...
+    `>>> df = mf.get_scheme_historical_nav("119597",as_Dataframe=True)`
+    `>>> print(df)`
+                     `nav`
+    `date                `
+    `26-10-2021  81.08400`
+    `25-10-2021  79.60400`
+    `20-10-2021  82.30800`
+    `19-10-2021  83.97800`
+    `18-10-2021  85.41100`
+    `...              ...`
 
 2. Get data as JSON
 
