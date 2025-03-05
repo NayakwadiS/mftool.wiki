@@ -72,7 +72,7 @@ Instantiation
 
 As mentioned earlier, mftool comes pre-built with all the right url mappings and hence 
 instantiating it requires no contructor arguments.
-example::
+
 
     from mftool import Mftool 
     mf = Mftool()
