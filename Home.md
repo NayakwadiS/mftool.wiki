@@ -61,8 +61,7 @@ further customize it.
 
 **Note**
 
-    All the data APIs support json return as well. Call any API with as_json=True
-    to get the json return. For example following would provide a json return.
+All the data APIs support json return as well. Call any API with `as_json=True` to get the json return. For example following would provide a json return.
     
     mf.get_scheme_quote('117865', as_json=True)
 
@@ -117,8 +116,7 @@ This is a scheme quote with all possible details. Since it is a dictionary you c
 **Warning**
 
 Always use AMFI codes of schemes.
-All scheme codes are presented here -
-[https://raw.githubusercontent.com/NayakwadiS/mftool/master/data/Scheme_codes.txt](https://raw.githubusercontent.com/NayakwadiS/mftool/master/data/Scheme_codes.txt)
+All scheme codes are presented here -[https://raw.githubusercontent.com/NayakwadiS/mftool/master/data/Scheme_codes.txt](https://raw.githubusercontent.com/NayakwadiS/mftool/master/data/Scheme_codes.txt)
 or 
 `use mf.get_scheme_codes()`
 	
@@ -142,8 +140,8 @@ To get more scheme details
 
 **Note** 
 
-    only use new scheme codes to get info presented here-
-    [https://github.com/NayakwadiS/Forecasting_Mutual_Funds/blob/master/codes.json](https://github.com/NayakwadiS/Forecasting_Mutual_Funds/blob/master/codes.json)
+only use new scheme codes to get info presented here-
+[https://github.com/NayakwadiS/Forecasting_Mutual_Funds/blob/master/codes.json](https://github.com/NayakwadiS/Forecasting_Mutual_Funds/blob/master/codes.json)
     
 
 List of Mutual Funds Scheme Codes & Names
@@ -169,8 +167,7 @@ programatically as well.
 
 **Note**
 
-    Output has been truncated for better legibility. This is a dictionary with more than thousand 
-    entries.
+Output has been truncated for better legibility. This is a dictionary with more than thousand entries.
 
 
 Get Scheme Historical NAV's data
@@ -233,14 +230,14 @@ Calculate Market value of Units
 This calculates the Today's Market value of units you are having.
 provide with scheme code and units balance you are having
 
->>> value = mf.calculate_balance_units_value(119597, 445.804)
->>> print(value)
-{'scheme_code': '119597',
- 'scheme_name': 'xxxxxxxxxxxxx',
- 'last_updated': '14-Aug-2019',
- 'nav': '40.0138',
- 'balance_units_value': '17838.31'
- }
+    >>> value = mf.calculate_balance_units_value(119597, 445.804)
+    >>> print(value)
+    {'scheme_code': '119597',
+     'scheme_name': 'xxxxxxxxxxxxx',
+     'last_updated': '14-Aug-2019',
+     'nav': '40.0138',
+     'balance_units_value': '17838.31'
+     }
  
 Calculate Returns
 -------------------------------
