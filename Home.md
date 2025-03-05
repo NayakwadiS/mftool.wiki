@@ -59,7 +59,7 @@ In this section we will focus on the basic usage and cover all the APIs which mf
 Though I would encourage you to take a look at the code and unittests in case you want to 
 further customize it.
 
-**note**
+**Note**
 
     All the data APIs support json return as well. Call any API with as_json=True
     to get the json return. For example following would provide a json return.
@@ -110,17 +110,17 @@ we need is Code for this company.
      "nav": "40.0138"
     }
 
-**note**
+**Note**
 
 This is a scheme quote with all possible details. Since it is a dictionary you can easily chop off fields of your interest.
 
-**warning**
+**Warning**
 
 Always use AMFI codes of schemes.
 All scheme codes are presented here -
-	https://raw.githubusercontent.com/NayakwadiS/mftool/master/data/Scheme_codes.txt
-	or 
-	use mf.get_scheme_codes()
+[https://raw.githubusercontent.com/NayakwadiS/mftool/master/data/Scheme_codes.txt](https://raw.githubusercontent.com/NayakwadiS/mftool/master/data/Scheme_codes.txt)
+or 
+`use mf.get_scheme_codes()`
 	
 
 Get Scheme Details
@@ -140,7 +140,7 @@ To get more scheme details
 ---------------------------------------------------
     >>> mf.get_scheme_info('xxxxxxx', as_json=True)
 
-**note** 
+**Note** 
 
     only use new scheme codes to get info presented here-
     [https://github.com/NayakwadiS/Forecasting_Mutual_Funds/blob/master/codes.json](https://github.com/NayakwadiS/Forecasting_Mutual_Funds/blob/master/codes.json)
@@ -167,7 +167,7 @@ programatically as well.
     .
     }
 
-**note**
+**Note**
 
     Output has been truncated for better legibility. This is a dictionary with more than thousand 
     entries.
@@ -221,7 +221,7 @@ Get Scheme Historical NAV's data
     .
     .
 
-**note**
+**Note**
 
 To use `mf.history()`, we have to use new scheme codes presented here-
 https://github.com/NayakwadiS/Forecasting_Mutual_Funds/blob/master/codes.json
