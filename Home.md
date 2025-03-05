@@ -72,10 +72,11 @@ Instantiation
 
 As mentioned earlier, mftool comes pre-built with all the right url mappings and hence 
 instantiating it requires no contructor arguments.
-`
-from mftool import Mftool 
-mf = Mftool()
-print(mf)`
+example::
+
+    from mftool import Mftool 
+    mf = Mftool()
+    print(mf)
 
 Driver Class for The Association of Mutual Funds in India (AMFI)
 
