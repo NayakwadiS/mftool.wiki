@@ -173,9 +173,8 @@ Get Scheme Historical NAV's data
 --------------------------------
 
 1. Get data as Dataframe
-
-    >>> df = mf.get_scheme_historical_nav("119597",as_Dataframe=True)
-    >>> print(df)
+    `>>> df = mf.get_scheme_historical_nav("119597",as_Dataframe=True)`
+    `>>> print(df)`
 
 2. Get data as JSON
 
