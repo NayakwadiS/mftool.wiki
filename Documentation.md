@@ -174,16 +174,16 @@ Get Scheme Historical NAV's data
 
 1. Get data as Dataframe
 
-    `>>> df = mf.get_scheme_historical_nav("119597",as_Dataframe=True)`
-    `>>> print(df)`
-                     `nav`
-    `date                `
-    `26-10-2021  81.08400`
-    `25-10-2021  79.60400`
-    `20-10-2021  82.30800`
-    `19-10-2021  83.97800`
-    `18-10-2021  85.41100`
-    `...              ...`
+    >>> df = mf.get_scheme_historical_nav("119597",as_Dataframe=True)
+    >>> print(df)
+                   nav
+    date                
+    26-10-2021  81.08400
+    25-10-2021  79.60400
+    20-10-2021  82.30800
+    19-10-2021  83.97800
+    18-10-2021  85.41100
+    ...              ...
 
 2. Get data as JSON
 
