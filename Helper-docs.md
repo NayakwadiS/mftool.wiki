@@ -46,7 +46,7 @@ A Word On Exception Handling
 Since this library would form a middleware of some other project. Hence it is not handling any 
 exception. 
 
-**warning**
+**Warning**
 
 You need to have a working internet connection while using this library. It will raise URLErorr in case there is no internet connectivity. Hence please handle this scenario in your code.
 
