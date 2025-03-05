@@ -46,7 +46,7 @@ A Word On Exception Handling
 Since this library would form a middleware of some other project. Hence it is not handling any 
 exception. 
 
-.. warning::
+**warning**
 
     You need to have a working internet connection while using this library. It will raise URLErorr 
     in case there is no internet connectivity. Hence please handle this scenario in your code.
@@ -59,7 +59,7 @@ In this section we will focus on the basic usage and cover all the APIs which mf
 Though I would encourage you to take a look at the code and unittests in case you want to 
 further customize it.
 
-.. note::
+**note**
 
     All the data APIs support json return as well. Call any API with as_json=True
     to get the json return. For example following would provide a json return.
@@ -86,13 +86,13 @@ Get Available Schemes
 
 To get all available schemes under specific AMC
 returns a dictionary with key as scheme code and value as scheme name for given amc.
-`
->>> result = mf.get_available_schemes('ICICI')
->>> print(result)
-{'112343': 'ICICI Prudential Banking and PSU Debt Fund -  Daily IDCW',
-.
-.
-}`
+
+    >>> result = mf.get_available_schemes('ICICI')
+    >>> print(result)
+    {'112343': 'ICICI Prudential Banking and PSU Debt Fund -  Daily IDCW',
+    .
+    .
+    }
 
 
 Getting a Scheme Quote
